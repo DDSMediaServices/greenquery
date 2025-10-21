@@ -1,0 +1,59 @@
+GreenQuery – Privacy Policy
+
+Effective Date: 21st October 2025
+
+1. Overview
+
+GreenQuery is a browser extension that helps users understand the environmental impact of their AI chatbot usage, including estimated CO₂ emissions and water consumption.
+We value your privacy and are committed to transparency about how data is handled. GreenQuery does not collect, store, or share any personal information on external servers. All processing occurs locally on your device.
+
+2. Data We Collect
+Data Type	Description	Storage	Shared?
+User Activity	Detects when an AI prompt is sent on supported websites (e.g., ChatGPT, Claude, Gemini, Perplexity) to estimate energy and water usage.	Stored locally in your browser.	❌ Not shared.
+Website Content (limited)	Reads minimal metadata (AI model name, token count) from supported AI pages to calculate impact. No message text or personal chat content is collected.	Stored locally.	❌ Not shared.
+Location (optional)	Uses browser locale or manual country selection to estimate local grid carbon intensity. No GPS or IP data is stored.	Stored locally.	❌ Not shared.
+Preferences	Saves tracker position, region settings, and graph display options.	Stored locally.	❌ Not shared.
+3. Data Storage and Retention
+
+All information (usage data and preferences) is stored in the user’s browser using chrome.storage.local.
+Data never leaves your device unless you manually export your analytics as a CSV file.
+You can delete all stored data at any time via the extension’s settings panel.
+
+4. Data Sharing and Transfers
+
+GreenQuery does not transmit any user data to external servers, third parties, or analytics platforms.
+We do not use cookies, remote databases, or tracking pixels of any kind.
+
+5. Permissions Explained
+
+storage – Saves environmental impact history, user preferences, and tracker settings locally.
+
+activeTab – Detects when the user interacts with supported AI chat sites to estimate usage.
+
+host_permissions – Runs scripts on supported AI sites (e.g., ChatGPT, Claude, Gemini) to extract model type and token usage data for calculations.
+
+All access is limited to these functions. The extension never executes or downloads remote code.
+
+6. Third-Party Services
+
+GreenQuery does not rely on any third-party APIs or analytics platforms. Optional “Offset” links (e.g., Rainforest.land
+) are opened only when a user clicks them.
+
+7. Your Privacy Choices
+
+Users can:
+
+Clear all stored data anytime via the Settings tab.
+
+Manually override their region (no geolocation required).
+
+Choose whether to use the extension on specific AI websites.
+
+8. Contact
+
+For questions or privacy concerns, please contact:
+📧 kenneth.ngai@ddsmedia.co
+
+9. Changes to This Policy
+
+If GreenQuery’s data handling changes, we will update this Privacy Policy and the Chrome Web Store listing before releasing any new version.
